@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Chaithra — Portfolio</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section id="home" class="hero">
+      <h1>M Chaithra</h1>
+      <p>Frontend Developer — building accessible and responsive web apps.</p>
+      <a href="#projects" class="cta">See My Work</a>
+    </section>
+
+   <!-- About Section -->
+<section id="about" class="about">
+  <h2>About</h2>
+  <div class="about-content">
+    <div class="about-text">
+      <p>
+        I am a passionate web developer skilled in HTML, CSS, and JavaScript.
+        I love creating modern, interactive, and responsive web experiences.
+      </p>
+      <!-- Download Resume Button -->
+      <a href="https://drive.google.com/file/d/1EKPzMYC3ulq9-DHUQ2IQPBtawAj1oFps/view?usp=drivesdk" download class="download-btn">Download Resume</a>
+    </div>
+    <div class="about-image">
+      <img src="https://res.cloudinary.com/dl4jjrwof/image/upload/v1759595351/photo_cytgig.jpg" alt="M Chaithra" />
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- 🔹 Projects Section -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <!-- Project Filters (Optional) -->
+  <div class="project-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="app">App</button>
+  </div>
+
+  <div id="projects-grid">
+    <div class="project-card" data-category="web">
+      <img src="https://res.cloudinary.com/duaou63qp/image/upload/v1751615946/IMG_20250704_132525.png_lzvrfl.png" alt="Portfolio Website">
+      <div class="project-info">
+        <h3>TextSpeechify</h3>
+        <p>TextSpeechify – Smart Speech & Text Converter is a full-stack AI-powered web app that converts speech, text, and documents for enhanced accessibility. Built with Flask, gTTS, and SpeechRecognition, it enables real-time conversions through a simple, user-friendly interface..</p>
+        <a href="https://github.com/chaithra2606/TextSpeechify" class="project-link">View Project</a>
+      </div>
+    </div>
+    </div>
+</section>
+<section id="education" class="education-section">
+  <div class="container">
+    <h2>Education</h2>
+    <div class="education-timeline">
+      
+      <div class="education-item">
+        <h3>Master of Computer Applications</h3>
+        <span class="edu-institute">Presidency University 2024-2026</span>
+        <p>Studied core subjects like Web Development, Data Structures, AI,UI/UX and Database Management.</p>
+      </div>
+      <div class="education-item">
+        <h3>Bachelor of Computer Applications</h3>
+        <span class="edu-institute">Jnana Jyothi Degree College 2021-2024</span>
+        <p>Studied core subjects like Web Development, Data Structures, and Database Management.</p>
+      </div>
+
+      <div class="education-item">
+        <h3>Pre-university</h3>
+        <span class="edu-institute">Jnana Jyothi PU College 2019-2021</span>
+        <p>Specialized in Science Stream with Mathematics and Computer Science.</p>
+      </div>
+
+      <div class="education-item">
+        <h3>Secondary School Certificate (SSC)</h3>
+        <span class="edu-institute">Z P H S Chinnabaldar 2018-2019</span>
+        <p>Completed school education with strong foundation in Science and Technology.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="certifications" class="certifications-section">
+  <div class="container">
+    <h2>Certifications</h2>
+    <div class="certifications-grid">
+      <div class="cert-card">
+        <img src="images/cert1.png" alt="Certification 1">
+        <h3>Frontend Development</h3>
+        <p>Issued by Coursera — 2024</p>
+        <a href="https://res.cloudinary.com/dl4jjrwof/image/upload/v1759679815/infosis_mongodb_certificate_page-0001_1_fe0wzu.jpg" target="_blank">View Certificate</a>
+      </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <form>
+        <label>Email
+          <input type="email" required />
+        </label>
+        <label>Message
+          <textarea required></textarea>
+        </label>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <small>© 2025 M Chaithra</small>
+  </footer>
+
+  <!-- Link to JS -->
+  <script src="portfolio.js"></script>
+</body>
+</html>
